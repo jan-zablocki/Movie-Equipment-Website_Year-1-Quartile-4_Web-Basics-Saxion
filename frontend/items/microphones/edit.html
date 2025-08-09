@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Microphone Database - Edit</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/x-icon" href="/files/img/favicon.ico">
+    <link rel="stylesheet" href="../../css/style.css">
+    <script src="../../js/script.js"></script>
+    <script defer src="../../js/items/microphones.js"></script>
+    <script defer src="../../js/search.js"></script>
+</head>
+<body>
+<div class="sidebar bar-block card a" style="display:none;right:0;" id="sidebar">
+    <button onclick="closeRightMenu()" class="bar-item button">Close &times;</button>
+    <a href="../../index.html" class="bar-item button">Home</a>
+    <a href="../../manage.html" class="bar-item button">Manage</a>
+    <a href="../../about.html" class="bar-item button">About</a>
+</div>
+<header>
+    <a href="../../index.html">
+        <img src="../../files/img/logo-white.svg" alt="logo" width=50px height=50px>
+    </a>
+    <fieldset>
+        <form id="search-form">
+            <input style="width: 100%" id="inputBox" type="search" placeholder="Type your search here">
+            <input id="searchButton" type="button">
+        </form>
+    </fieldset>
+    <button class="button xButton bar" onclick="openRightMenu()">&#9776;</button>
+</header>
+<main>
+    <h1>Edit Microphone</h1>
+    <form id="put-microphone">
+        <table>
+            <tr>
+                <td><p>Microphone name:</p></td>
+                <td><input type="text" placeholder="Microphone" id="microphoneName" value=""></td>
+            </tr>
+            <tr>
+                <td><p>Company ID:</p></td>
+                <td><input type="text" placeholder="Company ID" id="companyID" value=""></td>
+            </tr>
+            <tr>
+                <td><p>Year of release: </p></td>
+                <td><input type="text" placeholder="Year" id="releaseYear" value=""></td>
+            </tr>
+            <tr>
+                <td><p>Input type: </p></td>
+                <td><input type="text" placeholder="Input type" id="inputType" value=""></td>
+            </tr>
+            <tr>
+                <td><p>Dynamic range (dB): </p></td>
+                <td><input type="text" placeholder="Dynamic range" id="dynamicRange" value=""></td>
+            </tr>
+            <tr>
+                <td><p>Operating voltage: </p></td>
+                <td><input type="text" placeholder="Operating voltage" id="operatingVoltage" value=""></td>
+            </tr>
+            <tr>
+                <td><p>Frequency range: </p></td>
+                <td><input type="text" placeholder="Frequency range" id="frequencyRange" value=""></td>
+            </tr>
+            <tr>
+                <td><p>Impedance: </p></td>
+                <td><input type="text" placeholder="Impedance" id="impedance" value=""></td>
+            </tr>
+        </table>
+        <input type="submit" value="Update">
+    </form>
+</main>
+<footer>
+    <p>Copyright Jan Zabłocki, 2023</p>
+</footer>
+</body>
+</html>

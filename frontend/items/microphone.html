@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Microphone Database - Microphone info</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/x-icon" href="../files/img/favicon.ico">
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/script.js"></script>
+    <script defer src="../js/items/item/microphone.js"></script>;
+    <script defer src="../js/search.js"></script>
+</head>
+<body>
+<div class="sidebar bar-block card a" style="display:none;right:0;" id="sidebar">
+    <button onclick="closeRightMenu()" class="bar-item button">Close &times;</button>
+    <a href="../index.html" class="bar-item button">Home</a>
+    <a href="../manage.html" class="bar-item button">Manage</a>
+    <a href="../about.html" class="bar-item button">About</a>
+</div>
+<header>
+    <a href="../index.html">
+        <img src="../files/img/logo-white.svg" alt="logo" width=50px height=50px>
+    </a>
+    <fieldset>
+        <form id="search-form">
+            <input style="width: 100%" id="inputBox" type="search" placeholder="Type your search here">
+            <input id="searchButton" type="button">
+        </form>
+    </fieldset>
+    <button class="button xButton bar" onclick="openRightMenu()">&#9776;</button>
+</header>
+<main id="page">
+</main>
+<footer>
+    <p>Copyright Jan Zabłocki, 2023</p>
+</footer>
+</body>
+</html>
